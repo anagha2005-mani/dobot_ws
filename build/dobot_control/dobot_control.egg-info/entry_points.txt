@@ -1,0 +1,2 @@
+[console_scripts]
+dobot_node = dobot_control.dobot_node:main

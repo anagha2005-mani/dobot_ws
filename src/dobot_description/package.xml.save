@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>dobot_description</name>
+  <version>0.0.0</version>
+  <description>URDF for Dobot Magician</description>
+
+  <maintainer email="anagha@example.com">Anagha</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>urdf</exec_depend>
+  <exec_depend>xacro</exec_depend>
+</package>
+

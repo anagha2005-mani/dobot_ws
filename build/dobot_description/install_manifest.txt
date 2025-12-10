@@ -1,0 +1,16 @@
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/urdf/dobot_magician.urdf
+/home/anagha/dobot_ros_ws/install/dobot_description/share/ament_index/resource_index/package_run_dependencies/dobot_description
+/home/anagha/dobot_ros_ws/install/dobot_description/share/ament_index/resource_index/parent_prefix_path/dobot_description
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/environment/ament_prefix_path.sh
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/environment/ament_prefix_path.dsv
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/environment/path.sh
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/environment/path.dsv
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/local_setup.bash
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/local_setup.sh
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/local_setup.zsh
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/local_setup.dsv
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/package.dsv
+/home/anagha/dobot_ros_ws/install/dobot_description/share/ament_index/resource_index/packages/dobot_description
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/cmake/dobot_descriptionConfig.cmake
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/cmake/dobot_descriptionConfig-version.cmake
+/home/anagha/dobot_ros_ws/install/dobot_description/share/dobot_description/package.xml
